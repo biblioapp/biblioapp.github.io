@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "project": "project-13112403",
+  "generated_at": "2026-08-20 13:55:26",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/comics",
+    "/comics/dou-shi-lian-jin",
+    "/comics/ji-jia-ji-yuan",
+    "/comics/jian-xing-chen",
+    "/comics/lie-mo-ren-bi-ji",
+    "/comics/mao-niang-kuai-di",
+    "/comics/shan-yue-jiang-hu",
+    "/comics/tian-pin-wu-shi",
+    "/comics/wu-xing-shao-nian",
+    "/comics/xing-ji-ka-fei",
+    "/comics/yue-xia-zhen-tan",
+    "/contact",
+    "/features"
+  ],
+  "route_count": 15,
+  "missing_assets": []
+}
